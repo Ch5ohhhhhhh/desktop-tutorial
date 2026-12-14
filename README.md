@@ -1,5 +1,15 @@
-# Welcome to GitHub Desktop!
+# 基於累積溫度（GDD）模型的臺灣櫻花開花期預測分析
 
-This is your README. READMEs are where you can communicate what your project is and how to use it.
+海大生科系 Python 期末專題（1151）進度與程式碼紀錄。
 
-Write your name on line 6, save it, and then head back to GitHub Desktop.
+## 研究問題
+利用氣象站每日氣溫資料計算累積溫度（GDD），觀察並預測特定地區櫻花可能的開花時間點。
+
+## 資料來源
+- 氣象觀測資料：中央氣象署 CODiS 每日氣象資料（例如基隆測站 `466940`）
+- 程式筆記本：`0153B029.ipynb`
+
+## 目前進度
+- [x] 在 Google Colab 讀取氣溫資料並繪製初步圖表
+- [x] 實作每日 GDD 與累積 GDD 計算、開花門檻判斷與曲線圖
+- [ ] 加入實際開花紀錄做比對與參數調整
